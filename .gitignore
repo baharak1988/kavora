@@ -1,0 +1,17 @@
+# Dependency folders
+node_modules/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Unrelated tool demo created in the cloud workspace
+examples/
+
+# OS files
+.DS_Store
+Thumbs.db
