@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c8c2c0">
+  <meta name="description" content="کاوورا؛ برشته‌کاری کوچک قهوه‌ی تک‌خاستگاه. هر شنبه تازه برشت می‌کنیم و همان روز ارسال می‌کنیم.">
+  <title>کاوورا | برشته‌کاری قهوه‌ی تک‌خاستگاه</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232b1b14'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23e7a77f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="is-loading">
+
+  <a class="skip-link" id="skipLink" href="#products">رفتن به محتوای اصلی</a>
+
+  <div class="loader" id="loader" role="status" aria-live="polite" aria-label="در حال بارگذاری">
+    <div class="loader-brand" id="loaderBrand"></div>
+    <div class="loader-track" aria-hidden="true"><span class="loader-fill" id="loaderFill"></span></div>
+  </div>
+
+  <header class="site-header" id="siteHeader" data-state="over">
+    <div class="header-inner" id="headerInner"></div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true"></div>
+
+  <main id="main">
+
+    <!-- ============ SCENE ============ -->
+    <section class="scene" id="scene" aria-label="داستان قهوه">
+      <div class="scene-sticky" id="sceneSticky">
+        <canvas id="sceneCanvas" class="scene-canvas" role="img"></canvas>
+        <div class="scene-fade scene-fade-top" aria-hidden="true"></div>
+        <div class="scene-fade scene-fade-bottom" aria-hidden="true"></div>
+        <div class="moments" id="moments"></div>
+        <div class="scene-cards" id="sceneCards" aria-hidden="true"></div>
+        <nav class="scene-rail" id="sceneRail"></nav>
+        <div class="scroll-hint" id="scrollHint" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="section products" id="products"><div class="container" id="productsWrap"></div></section>
+
+    <!-- ============ FINDER ============ -->
+    <section class="section finder" id="finder" aria-labelledby="finderTitle">
+      <div class="container">
+        <div class="finder-panel reveal" id="finderPanel"></div>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section why" id="why"><div class="container" id="whyWrap"></div></section>
+
+    <!-- ============ BREW GUIDE ============ -->
+    <section class="section brew" id="brew"><div class="container" id="brewWrap"></div></section>
+
+    <!-- ============ MONTHLY PLAN ============ -->
+    <section class="section plan" id="plan" aria-labelledby="planTitle">
+      <div class="container">
+        <div class="plan-panel reveal" id="planPanel"></div>
+      </div>
+    </section>
+
+    <!-- ============ OUR STORY ============ -->
+    <section class="section story" id="story"><div class="container" id="storyWrap"></div></section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq"><div class="container" id="faqWrap"></div></section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="siteFooter"></footer>
+
+  <!-- ============ CART ============ -->
+  <div class="cart-layer" id="cartLayer" aria-hidden="true">
+    <div class="cart-scrim" id="cartScrim"></div>
+    <aside class="cart-panel" id="cartPanel" role="dialog" aria-modal="true" aria-labelledby="cartTitle" tabindex="-1">
+      <div class="cart-head" id="cartHead"></div>
+      <div class="cart-body" id="cartBody"></div>
+      <div class="cart-foot" id="cartFoot"></div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <style>
+      .loader{display:none!important}
+      body.is-loading{overflow:auto!important}
+      body.is-loading main,body.is-loading footer{display:block!important}
+    </style>
+    <p style="padding:24px;text-align:center;font-family:sans-serif">برای دیدن سایت، جاوااسکریپت مرورگر را روشن کنید.</p>
+  </noscript>
+
+  <script src="config.js"></script>
+  <script src="data/frames.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
