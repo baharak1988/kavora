@@ -8,6 +8,7 @@
   document.documentElement.classList.add('js');
 
   var CFG = window.KAVORA;
+  var BASE = window.KAVORA_BASE || '';
   var U = window.KavoraUtil;
   var CART = window.KavoraCart;
   var pageStart = (window.performance && performance.now) ? performance.now() : Date.now();
@@ -186,7 +187,7 @@
     CFG.products.forEach(function (p, idx) {
       html += '<article class="p-card reveal" id="product-' + p.id + '" data-product="' + p.id + '" style="background:' + p.color + ';--delay:' + (idx * 90) + 'ms">' +
         '<div class="p-card-top"><span class="p-badge' + (p.badge ? '' : ' is-empty') + '">' + (p.badge || '') + '</span></div>' +
-        '<div class="p-bag-wrap"><img class="p-bag" src="' + p.image + '" alt="' + altBag(p) + '" loading="lazy" decoding="async"></div>' +
+        '<div class="p-bag-wrap"><img class="p-bag" src="' + BASE + p.image + '" alt="' + altBag(p) + '" loading="lazy" decoding="async"></div>' +
         '<div class="p-title-row"><h3 class="p-name">' + p.name + '</h3><span class="p-origin">' + p.origin + '</span></div>' +
         '<div class="p-rule"></div>' +
         '<div class="p-meta-row"><span class="p-meta-label">' + CFG.productLabels.roast + '</span>' +
@@ -280,7 +281,7 @@
     if (!box) return;
     box.innerHTML =
       '<div class="eyebrow">' + f.resultLabel + '</div>' +
-      '<img class="result-bag" src="' + res.product.image + '" alt="' + altBag(res.product) + '" loading="lazy" decoding="async">' +
+      '<img class="result-bag" src="' + BASE + res.product.image + '" alt="' + altBag(res.product) + '" loading="lazy" decoding="async">' +
       '<h3 class="result-name">' + res.product.name + '</h3>' +
       '<div class="result-origin">' + res.product.origin + '</div>' +
       '<p class="result-reason">' + res.taste.reason + '</p>' +
@@ -304,11 +305,11 @@
     var html = headHtml('whyTitle', w.label, w.title, w.text);
     html += '<div class="why-grid">' +
       '<article class="tile tile-beans reveal">' +
-        '<img class="tile-beans-img" src="images/beans.webp" alt="" loading="lazy" decoding="async">' +
+        '<img class="tile-beans-img" src="' + BASE + 'images/beans.webp" alt="" loading="lazy" decoding="async">' +
         '<div class="tile-text"><h3>' + t.beans.title + '</h3><p>' + t.beans.text + '</p></div>' +
       '</article>' +
       '<article class="tile tile-grind reveal" style="--delay:90ms">' +
-        '<img class="tile-grind-img" src="images/grind.webp" alt="" loading="lazy" decoding="async">' +
+        '<img class="tile-grind-img" src="' + BASE + 'images/grind.webp" alt="" loading="lazy" decoding="async">' +
         '<div class="tile-text"><h3>' + t.grind.title + '</h3><p>' + t.grind.text + '</p></div>' +
       '</article>' +
       '<article class="tile tile-week reveal">' +
@@ -366,7 +367,7 @@
         '<ol class="brew-steps" id="brewSteps"></ol>' +
       '</div>' +
       '<div class="brew-photo reveal" style="--delay:100ms">' +
-        '<img src="images/pour.webp" alt="ریختن قهوه از پارچ شیشه‌ای با شیر برنجی در قیف سرامیکی" loading="lazy" decoding="async">' +
+        '<img src="' + BASE + 'images/pour.webp" alt="ریختن قهوه از پارچ شیشه‌ای با شیر برنجی در قیف سرامیکی" loading="lazy" decoding="async">' +
       '</div>' +
     '</div>';
     wrap.innerHTML = html;
@@ -447,7 +448,7 @@
         '<div class="plan-price">' + p.priceText + '</div>' +
         '<button class="btn btn-cream" type="button" data-add-plan>' + p.button + '</button>' +
       '</div>' +
-      '<div class="plan-photo"><img src="images/latte.webp" alt="فنجان لاته با طرح قلب روی سطح روشن" loading="lazy" decoding="async"></div>';
+      '<div class="plan-photo"><img src="' + BASE + 'images/latte.webp" alt="فنجان لاته با طرح قلب روی سطح روشن" loading="lazy" decoding="async"></div>';
   }
 
   /* =======================================================
@@ -466,7 +467,7 @@
           '<a class="btn btn-primary" href="#products">' + s.button + '</a>' +
         '</div>' +
         '<div class="story-photo reveal" style="--delay:100ms">' +
-          '<img src="images/drip.webp" alt="دم‌آوری قهوه با قیف سرامیکی و شیر برنجی" loading="lazy" decoding="async">' +
+          '<img src="' + BASE + 'images/drip.webp" alt="دم‌آوری قهوه با قیف سرامیکی و شیر برنجی" loading="lazy" decoding="async">' +
         '</div>' +
       '</div>';
     document.getElementById('story').setAttribute('aria-labelledby', 'storyTitle');

@@ -246,6 +246,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   z-index: -1;
   height: 124px;
   background: linear-gradient(to bottom, rgba(200, 194, 192, .99) 0%, rgba(200, 194, 192, .88) 44%, rgba(200, 194, 192, .42) 76%, rgba(200, 194, 192, 0) 100%);
+  background-repeat: no-repeat;
   border-bottom: 1px solid transparent;
   pointer-events: none;
   transition: background-color .35s ease, height .35s ease, border-color .35s ease;

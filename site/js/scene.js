@@ -9,6 +9,7 @@
   'use strict';
 
   var CFG = window.KAVORA;
+  var BASE = window.KAVORA_BASE || '';
   var DATA = window.KAVORA_FRAMES;
   var U = window.KavoraUtil;
   var BG = DATA.bg || '#c8c2c0';
@@ -803,7 +804,7 @@
       var tmpW = Math.max(1, document.documentElement.clientWidth);
       var tmpH = Math.max(1, window.innerHeight);
       var mobileFrames = (tmpW <= 899) || (tmpH > tmpW && tmpW <= 1100);
-      framesDir = 'assets/frames/' + (mobileFrames ? 'mobile' : 'desktop') + '/';
+      framesDir = BASE + 'assets/frames/' + (mobileFrames ? 'mobile' : 'desktop') + '/';
 
       images = [];
       for (var i = 0; i < N; i++) images.push(makeImageRecord());

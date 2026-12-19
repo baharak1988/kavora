@@ -5,6 +5,7 @@
   'use strict';
 
   var CFG = window.KAVORA;
+  var BASE = window.KAVORA_BASE || '';
   var FA_DIGITS = '۰۱۲۳۴۵۶۷۸۹';
 
   function faDigits(value) {
@@ -276,7 +277,7 @@
       var g = isPlan ? null : grind(it.grind);
       var name = isPlan ? CFG.plan.cartName : p.name;
       var meta = isPlan ? CFG.plan.cartMeta : CFG.cart.weight;
-      var img = isPlan ? CFG.plan.cartImage : p.image;
+      var img = BASE + (isPlan ? CFG.plan.cartImage : p.image);
       var price = (isPlan ? CFG.plan.price : p.price) * it.qty;
       html += '<article class="cart-item" data-key="' + k + '">' +
         '<div class="cart-thumb' + (isPlan ? ' cart-thumb--plan' : '') + '"><img src="' + img + '" alt="' + name + '" loading="lazy"></div>' +

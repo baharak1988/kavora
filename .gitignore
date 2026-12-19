@@ -15,3 +15,6 @@ examples/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local build output (the plugin zip is committed instead of this folder)
+dist/
